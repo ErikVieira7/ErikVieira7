@@ -20,6 +20,7 @@ Desenvolvedor júnior e profissional de suporte de TI em Niterói (RJ). Formado 
 ## 🚀 Projetos em destaque
 
 - **Sexta!** — PWA de jogos de grupo para jogar com amigos no mesmo lugar (Quem Sou Eu, Mímica, Stop…). TypeScript. [Jogar agora](https://sexta-iota.vercel.app)
+- **Portfólio** — meu site pessoal, com um avatar 3D em three.js que acompanha o mouse. [Ver site](https://erikvieira7.github.io)
 - **Gestão de certificados digitais** — sistema interno em Node.js/Express que acompanha o vencimento de certificados de ~360 empresas clientes, com importação/exportação de Excel e lembretes automáticos via API do WhatsApp Business. *(código privado, da empresa)*
 - **Zukk Web** — meu serviço de criação de sites para pequenos negócios.
 
