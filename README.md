@@ -1,4 +1,6 @@
-# Olá, eu sou o Erik 👋
+<p align="center">
+  <img src="assets/typing.svg" alt="Olá! Eu sou o Erik Vieira — desenvolvedor júnior" />
+</p>
 
 Desenvolvedor júnior e profissional de suporte de TI em Niterói (RJ). Formado em Análise e Desenvolvimento de Sistemas (Estácio). Hoje trabalho com infraestrutura e sistemas internos num escritório de contabilidade, onde também desenvolvo ferramentas para automatizar o dia a dia da equipe.
 
@@ -17,9 +19,17 @@ Desenvolvedor júnior e profissional de suporte de TI em Niterói (RJ). Formado 
 
 ## 🚀 Projetos em destaque
 
-- **Sexta!** — PWA de jogos de grupo para jogar com amigos no mesmo lugar (Quem Sou Eu, Mímica, Stop…). TypeScript.
+- **Sexta!** — PWA de jogos de grupo para jogar com amigos no mesmo lugar (Quem Sou Eu, Mímica, Stop…). TypeScript. [Jogar agora](https://sexta-iota.vercel.app)
 - **Gestão de certificados digitais** — sistema interno em Node.js/Express que acompanha o vencimento de certificados de ~360 empresas clientes, com importação/exportação de Excel e lembretes automáticos via API do WhatsApp Business. *(código privado, da empresa)*
 - **Zukk Web** — meu serviço de criação de sites para pequenos negócios.
+
+## 🐍 Minhas contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ErikVieira7/ErikVieira7/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ErikVieira7/ErikVieira7/output/github-snake.svg" />
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/ErikVieira7/ErikVieira7/output/github-snake.svg" />
+</picture>
 
 ## 📫 Contato
 
