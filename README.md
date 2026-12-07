@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/typing.svg" alt="Olá! Eu sou o Erik Vieira — desenvolvedor júnior" />
+  <img src="assets/digitando.svg" alt="Olá! Eu sou o Erik Vieira — desenvolvedor júnior" />
 </p>
 
 Desenvolvedor júnior e profissional de suporte de TI em Niterói (RJ). Formado em Análise e Desenvolvimento de Sistemas (Estácio). Hoje trabalho com infraestrutura e sistemas internos num escritório de contabilidade, onde também desenvolvo ferramentas para automatizar o dia a dia da equipe.
